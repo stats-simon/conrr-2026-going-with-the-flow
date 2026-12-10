@@ -1,10 +1,4 @@
 
-install.packages("here")
-library(here)
-
-install.packages("ggplot2")
-library(ggplot2)
-
 DATA <- readRDS(here("data","data.rds"))
 
 png (filename=here("cp702","cp702.png"), width=800 , height=800)
@@ -20,6 +14,10 @@ ggplot(data = DATA, aes(x=age,y=circumference, color = Tree, group=Tree)) +
   )
 
 dev.off()
+
+
+
+
 
 
   
