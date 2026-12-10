@@ -28,9 +28,26 @@ xtabs(~age,data)
 data$age<-as.factor(data$age)
 data$Tree<-factor(data$Tree,levels=c("1","2","3","4","5"))
 ggplot(data,aes(x=age,y=circumference))+geom_point()
+plot_combined1<-ggplot(data,aes(x=age,y=circumference,color=(Tree),group=Tree))+geom_point(size=3)+geom_line()+theme_classic()+labs(x="Age",y="Circumference",title="Tree circumference by age")
 plot_combined<-ggplot(data,aes(x=age,y=circumference,fill=Tree))+geom_col(position="dodge")+theme_classic()+labs(x="Age",y="Circumference",title="Tree circumference by age")
-install.packages("gridExtra")
-library(gridExtra,)
-ggsave( "plot.png",plot = plot_combined, device = "png", path=here("7528"), width = 13,height=10)
+install.packages("gridExtra",repos="https://www.r-project.org")
+library(gridExtra)
+plot_combined2<-grid.arrange(plot_combined,plot_combined1,ncol=1)
+ggsave("plot.png", plot = plot_combined2,device = "png",path=here("7528"),width = 13,height=10)
 ```
+
+##New exercises- afternoon
+
+```{r}
+here()
+library(readxl)
+install.packages("openxlsx",repos="https://www.r-project.org")
+library("openxlsx")
+Q1DATA<-read_xlsx("/Users/samuelayman/Uni cambridge/Classes/R/GIThub/WithSimon/Q1_data.xlsx.xlsx")
+Q1DATA <- read.xlsx(xlsxFile=here("Q1_data.xlsx.xlsx"))
+xtabs(~Sex,Q1DATA)
+
+here()
+```
+
 Note that the `echo = FALSE` parameter was added to the code chunk to prevent printing of the R code that generated the plot.
