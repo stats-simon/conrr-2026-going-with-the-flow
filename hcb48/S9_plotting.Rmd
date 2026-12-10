@@ -18,8 +18,8 @@ knitr::opts_chunk$set(echo = TRUE)
 ```{r}
 library("here")
 here() # tells you the file path
-here("data.rds")
-data <-readRDS("/Users/hannah/GIT/conrr-2026-going-with-the-flow/data/data.rds")
+data <- readRDS(here("data","data.rds"))
+##data <-readRDS("/Users/hannah/GIT/conrr-2026-going-with-the-flow/data/data.rds")
 ```
 
 [**Simon's Plot**]{.underline}
