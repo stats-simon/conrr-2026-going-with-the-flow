@@ -1,6 +1,6 @@
 library("here")
 DATA <- readRDS(here("data","data.rds"))
-png(filename=here("test123","ma2285plot.png"),width=800,height=1800,bg="white",res=72*2)
+png(filename=here("ma2285","ma2285plot.png"),width=800,height=1800,bg="white",res=72*2)
 layout(mat=matrix(1:2,nrow=2),heights=c(4,4))
 years<-floor(DATA$age/365)
 boxplot(circumference ~ years, data=DATA, col="blue", main = "Trunk Age and Circumference",
