@@ -43,7 +43,7 @@ boxplot(temperature ~ age, data=DATA,
         col="grey")
 
 
-#dev.off() 
+dev.off() 
 
 ```
 
