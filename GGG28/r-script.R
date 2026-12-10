@@ -12,6 +12,8 @@ ggplot(data=DATA, mapping = aes(x=circumference, y=age, col =Tree)) +
        caption="Data source: simon's going with the flow",
        x="circumfrence", y="age") + theme_classic()
 
+## plot of age against temperature
+
 plot <- ggplot(data=DATA, mapping = aes(x=circumference, y=age, col =Tree)) + 
   geom_line() +
   labs(title="Relationship between age and temperature",
@@ -19,7 +21,3 @@ plot <- ggplot(data=DATA, mapping = aes(x=circumference, y=age, col =Tree)) +
        caption="Data source: simon's going with the flow",
        x="circumfrence",
        y="age") + theme_classic()
-here("plot")
-png("plot")
-here("C:/Users/Ghirm/Documents/MPhil modules/ConnR/conrr-2026-going-with-the-flow/GGG28")
-here("plot")
